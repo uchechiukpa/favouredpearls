@@ -71,7 +71,7 @@ const Approval = () => {
         // Function to fetch data from the API
         const fetchData = async () => {
           try {
-            const response = await fetch('http://localhost:8080/expense');
+            const response = await fetch('http://localhost:8080/expense/unapproved');
             if (response.ok) {
               const data = await response.json();
               
