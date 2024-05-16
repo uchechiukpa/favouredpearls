@@ -23,9 +23,12 @@ const Header = () => {
         </div>
 
 
-        <div className="flex justify-center items-center rounded-2xl bg-pink-800 px-4 py-2  text-white">
-            Join us now
+        <div className="flex justify-center items-center">
+            <Link href="/contact" className="text-white rounded-2xl bg-purple-600 px-4 py-2  mr-3">Join us now</Link>
+            <Link href="/login" className="text-white rounded-2xl bg-purple-600 px-4 py-2 ">Login</Link>
         </div>
+
+ 
 
 
 
