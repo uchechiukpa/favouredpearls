@@ -7,7 +7,7 @@ export const metadata: Metadata = {
 };
 
 const LAST_UPDATED = "9 December 2026";
-const CONTACT_EMAIL = "info@f";
+const CONTACT_EMAIL = "favouredpearlschool@gmail.com";
 const ADDRESS = "20, Ashafa Tijani, Ifako, Gbagada, Lagos State, Nigeria";
 
 export default function PrivacyPolicyPage() {
