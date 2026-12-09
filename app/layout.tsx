@@ -8,7 +8,10 @@ const inter = Inter({ subsets: ["latin"] });
 export const metadata: Metadata = {
   title: "favoured pearls school",
   description: "favoured pearls school",
-  icons: '../public/logo.png'
+  icons: '../public/logo.png', 
+  other: {
+    "facebook-domain-verification": "71lkrsfijtu0j6yqrb4u3qcozsxtiw",
+  },
 };
 
 
